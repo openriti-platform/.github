@@ -40,7 +40,7 @@ OpenRiti, formerly OpenChoreo and now a CNCF Sandbox project, is a complete, ope
 
 Under the hood, OpenRiti brings together a Backstage-powered developer portal, built-in CI and GitOps, observability, RBAC, and analytics, organized across dedicated control, CI, data, and observability planes. Platform engineers get a production-ready foundation they can operate and extend.
 
-OpenRiti was originally developed by [WSO2](https://wso2.com), based on its experience building the SaaS internal developer platform formerly known as WSO2 Choreo (now WSO2 Developer Platform), bringing its core ideas to the open-source community. It is a complete rewrite, not a fork of Choreo, based on what we learned from Choreo's users over the years.
+OpenRiti was originally developed by [Choreo Labs](https://choreolabs.com/) (formerly WSO2), based on its experience building its SaaS Internal Developer Platform, bringing its core ideas to the open-source community. It is a complete rewrite, not a fork of that platform, based on what we learned from its users over the years.
 
 ## How does OpenRiti work?
 OpenRiti is built around a multi-plane architecture, where each plane handles a distinct concern and operates independently.
