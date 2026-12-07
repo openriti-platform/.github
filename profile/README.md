@@ -26,7 +26,7 @@
 </div>
 
 > [!NOTE]
-> OpenChoreo is now OpenRiti, and we are partway through the rename. Repositories are moving to this organization. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and the links on this page point to where things live today.
+> OpenChoreo is now OpenRiti, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will be phased out over time as they move here. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and the links on this page point to where things live today.
 
 ## Why OpenRiti?
 Kubernetes gives you powerful primitives like Namespaces, Deployments, CronJobs, Services, and NetworkPolicies, but they're too low-level for most developers. Platform engineers end up building the actual platform from scratch: defining higher-level abstractions, wiring together tools for delivery, security and observability, and maintaining all of it as an in-house product.
