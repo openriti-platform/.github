@@ -15,7 +15,7 @@
 [![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fopenchoreo%2Fopenchoreo.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fopenchoreo%2Fopenchoreo?ref=badge_shield)
 [![CNCF Sandbox](https://img.shields.io/badge/CNCF-Sandbox-00ADD8?logo=cloud-native-computing-foundation&logoColor=white)](https://www.cncf.io/projects/openchoreo/)
 [![Twitter Follow](https://img.shields.io/twitter/follow/openchoreo?style=social)](https://x.com/openchoreo)
-[![Slack](https://img.shields.io/badge/slack-openriti-blue?logo=slack)](https://cloud-native.slack.com/channels/openriti)
+[![Slack](https://img.shields.io/badge/slack-openchoreo-blue?logo=slack)](https://cloud-native.slack.com/archives/C0ABYRG1MND)
 
 <!-- Security & Compliance -->
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11819/badge)](https://www.bestpractices.dev/projects/11819)
@@ -26,7 +26,7 @@
 </div>
 
 > [!NOTE]
-> OpenChoreo is now OpenRiti, and we are partway through the rename. Repositories are moving to this organization. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and the links on this page point to where things live today.
+> OpenChoreo is now OpenRiti, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will be phased out over time as they move here. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and the links on this page point to where things live today.
 
 ## Why OpenRiti?
 Kubernetes gives you powerful primitives like Namespaces, Deployments, CronJobs, Services, and NetworkPolicies, but they're too low-level for most developers. Platform engineers end up building the actual platform from scratch: defining higher-level abstractions, wiring together tools for delivery, security and observability, and maintaining all of it as an in-house product.
@@ -40,7 +40,7 @@ OpenRiti, formerly OpenChoreo and now a CNCF Sandbox project, is a complete, ope
 
 Under the hood, OpenRiti brings together a Backstage-powered developer portal, built-in CI and GitOps, observability, RBAC, and analytics, organized across dedicated control, CI, data, and observability planes. Platform engineers get a production-ready foundation they can operate and extend.
 
-OpenRiti was originally developed by [WSO2](https://wso2.com), based on its experience building the SaaS internal developer platform formerly known as WSO2 Choreo (now WSO2 Developer Platform), bringing its core ideas to the open-source community. It is a complete rewrite, not a fork of Choreo, based on what we learned from Choreo's users over the years.
+OpenRiti was originally developed by [Choreo Labs](https://choreolabs.com/) (formerly WSO2), based on its experience building its SaaS Internal Developer Platform, bringing its core ideas to the open-source community. It is a complete rewrite, not a fork of that platform, based on what we learned from its users over the years.
 
 ## How does OpenRiti work?
 OpenRiti is built around a multi-plane architecture, where each plane handles a distinct concern and operates independently.
@@ -99,7 +99,7 @@ Contributions are welcome, whether you are fixing a bug, improving documentation
 
 - [Contributor Guide](https://github.com/openchoreo/openchoreo/blob/main/docs/contributors/README.md): how to get started.
 - [Report an Issue](https://github.com/openchoreo/openchoreo/issues): tell us what is broken or missing.
-- [Join our Slack](https://cloud-native.slack.com/channels/openriti): talk to the community.
+- [Join our Slack](https://cloud-native.slack.com/archives/C0ABYRG1MND): talk to the community.
 
 ## Roadmap
 The [OpenRiti Roadmap](https://github.com/orgs/openchoreo/projects/4/views/2) lists completed milestones and upcoming plans.
