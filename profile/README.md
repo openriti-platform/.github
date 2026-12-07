@@ -1,14 +1,33 @@
+> [!NOTE]
+> **OpenChoreo is now OpenRiti**, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will transferred here in January 2027. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and any links to will remain unchanged.
+
 <div align="left">
-  <p></p><p></p>
-  <p>
-    <img
-    src="./images/openriti-logo.png" alt="OpenRiti Logo"
-    width="120"/>
-  </p>
+
   <h1 style="font-size: 1.5em;">
-    OpenRiti: a complete, open-source developer platform for Kubernetes
+    Build your internal developer platform with OpenRiti
+    <br/>
+    <i>(formerly OpenChoreo)</i>
   </h1>
-  <p>OpenRiti is a developer platform for Kubernetes offering development and architecture abstractions, a Backstage-powered developer portal, application CI/CD, GitOps, and observability.</p>
+
+  <h3>
+    OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes
+  </h3>
+  <ul>
+    <li>
+      <b>Batteries included, but swappable:</b> CI/CD, GitOps, observability, identity, audit logs, delivery and cost insights and more, replaceable with the tools you already use
+    </li>
+    <li>
+      <b>One control plane, many interfaces:</b> A consistent experience across a Backstage developer portal, CLI, API and MCP servers, all with access controls
+    </li>
+    <li>
+      <b>Developer abstractions and platform building blocks:</b> Kubernetes without the cognitive load for developers, and building blocks for platform engineers to shape their own golden paths
+    </li>
+    <li>
+      <b>Built for humans and agents from the ground up:</b> AI agents that work within the same guardrails as your team, and built-in platform agents for day-to-day operations
+    </li>
+  </ul>
+
+OpenRiti is a CNCF Sandbox project
 
 <!-- License & Community -->
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -24,9 +43,6 @@
 [![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=openchoreo)](https://insights.linuxfoundation.org/project/openchoreo)
 [![GitHub Release](https://img.shields.io/github/v/release/openchoreo/openchoreo)](https://github.com/openchoreo/openchoreo/releases/latest)
 </div>
-
-> [!NOTE]
-> OpenChoreo is now OpenRiti, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will be phased out over time as they move here. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and the links on this page point to where things live today.
 
 ## Why OpenRiti?
 Kubernetes gives you powerful primitives like Namespaces, Deployments, CronJobs, Services, and NetworkPolicies, but they're too low-level for most developers. Platform engineers end up building the actual platform from scratch: defining higher-level abstractions, wiring together tools for delivery, security and observability, and maintaining all of it as an in-house product.
@@ -82,6 +98,11 @@ The easiest way to try OpenRiti is the [Quick Start Guide](https://openchoreo.de
 For a deeper understanding of OpenRiti's architecture, see [OpenRiti Concepts](https://openchoreo.dev/docs/category/concepts/).
 
 The [Installation Guide](https://openchoreo.dev/docs/getting-started/try-it-out/on-k3d-locally/) covers the installation methods.
+
+## Demos
+
+- A hosted read-only demo with simulated traffic: https://console.readonly.demo.openchoreo.wso2.com/
+- Hosted sandbox, a 1 hour playground to try the UI, CLI and MCPs in your browser (requires GitHub login): https://demo.openchoreo.wso2.com/
 
 ## Samples
 
