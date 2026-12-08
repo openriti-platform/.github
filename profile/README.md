@@ -3,6 +3,14 @@
 
 <div align="left">
 
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./images/openriti-horizontal-white.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./images/openriti-horizontal-ink.svg">
+      <img src="./images/openriti-horizontal-ink.svg" alt="OpenRiti" width="260">
+    </picture>
+  </p>
+
   <h1 style="font-size: 1.5em;">
     Build your internal developer platform with OpenRiti
     <br/>
