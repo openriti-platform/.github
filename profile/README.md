@@ -1,5 +1,5 @@
 > [!NOTE]
-> **OpenChoreo is now OpenRiti**, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will transferred here in January 2027. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and any links to will remain unchanged.
+> **OpenChoreo is now OpenRiti**, and we are partway through the rename. The source repositories are still in the [openchoreo](https://github.com/openchoreo) organization, which will be transferred here in January 2027. For now the code, CLI, Helm charts, container images, the `openchoreo.dev` API group and the documentation site still use the `openchoreo` name, and any links to them will remain unchanged.
 
 <div align="left">
 
@@ -70,7 +70,7 @@ OpenRiti was originally developed by [Choreo Labs](https://choreolabs.com/) (for
 OpenRiti is built around a multi-plane architecture, where each plane handles a distinct concern and operates independently.
 
 <div align="left">
-  <img src="./images/openriti-architecture-diagram.svg" alt="OpenRiti Architecture" width="800"/>
+  <img src="./images/openriti-architecture-diagram.png" alt="OpenRiti Architecture" width="800"/>
 </div>
 </br>
 
